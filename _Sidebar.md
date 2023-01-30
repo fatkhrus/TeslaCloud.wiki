@@ -2,4 +2,5 @@
 * [Tag](https://github.com/fatkhrus/TeslaCloud/wiki/Tag)
 * [TagCloud](https://github.com/fatkhrus/TeslaCloud/wiki/TagCloud)
 * [Web settings](https://github.com/fatkhrus/TeslaCloud/wiki/WebSettings)
+* * [Connections](https://github.com/fatkhrus/TeslaCloud/wiki/Connections)
 
