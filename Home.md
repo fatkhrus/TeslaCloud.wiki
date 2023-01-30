@@ -91,7 +91,7 @@ void setup(){
   Tag tag("BUT", 7, INPUT_PULLUP); //setup tag with name "BUT" for reading value from 7 pin 
   cloudclient.addTag(tag); // bind tag to the cloud. In the loop every timer period (default 1000ms) pin be readed and send to the cloud if the value is changed
   
-   Tag tag2("L3", 3, OUTPUT, ANALOG_PIN); //setup tag with name "L3" for writing value to 3 pin
+   Tag tag2("L3", 3, OUTPUT, DIGITAL_PIN); //setup tag with name "L3" for writing value to 3 pin
   cloudclient.addTag(tag2); // bind tag the cloud
 }
 
@@ -120,7 +120,7 @@ void setup(){
   Tag tag("BUT", 7, INPUT_PULLUP); //setup tag with name "BUT" for reading value from 7 pin 
   cloudclient.addTag(tag); // bind tag to the cloud. In the loop every timer period (default 1000ms) pin be readed and send to the cloud if the value is changed
   
-   Tag tag2("L3", 3, OUTPUT, ANALOG_PIN); //setup tag with name "L3" for writing value to 3 pin
+   Tag tag2("L3", 3, OUTPUT, DIGITAL_PIN); //setup tag with name "L3" for writing value to 3 pin
   cloudclient.addTag(tag2); // bind tag the cloud
 }
 
