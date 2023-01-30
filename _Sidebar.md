@@ -6,4 +6,5 @@
   * [Tags](https://github.com/fatkhrus/TeslaCloud/wiki/Tags)
   * [Debug](https://github.com/fatkhrus/TeslaCloud/wiki/Debug)
   * [Files](https://github.com/fatkhrus/TeslaCloud/wiki/Files)
+* [EEPromManager](https://github.com/fatkhrus/TeslaCloud/wiki/EEPromManager)
 
