@@ -26,7 +26,6 @@ void setDeadband(float deadband);//if you don't want set deadband for the analog
 ### Requirements
 - You need to call `run()` for the instance of teslacloud in the main loop of the program `loop()`, it synchronizes communication with Tesla Cloud according to its timer and requests tag's value every cycle
 
-```
 <a id="example"></a>
 ## Example
 ```cpp
