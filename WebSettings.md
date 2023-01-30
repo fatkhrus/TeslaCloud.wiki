@@ -4,6 +4,7 @@ It's possible to make all settings for the device by using WEB interface. It's p
 ## Content
 - [Initialization](#init)
 - [Example](#example)
+- [Results](#results)
 
 <a id="init"></a>
 ## Initialization
@@ -39,3 +40,8 @@ void loop() {
   cloudclient.run();
 }
 ```
+<a id="results"></a>
+## Results
+When you first start this example Wi-Fi is initialized like AP. You have to find "ESP WEB Config" like in the picture:
+![image](https://user-images.githubusercontent.com/29060915/215436616-09124447-7b30-4da7-9601-8f18f7b496df.png)
+
