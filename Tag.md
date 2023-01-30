@@ -29,8 +29,7 @@ void setDeadband(float deadband);//if you don't want set deadband for the analog
 <a id="example"></a>
 ## Example
 ```cpp
-// example read pins from the ESP and send it to the Tesla Cloud
-// get other tag's value and write it to ESP other pin.
+// example read analog pin from the ESP and send it to the Tesla Cloud
 
 #include "TeslaCloud.h"
 
@@ -44,11 +43,11 @@ void setup(){
   
   cloudclient.connect(ssid, password); //connect to Wi-Fi by using ssid and password
   
-  Tag tag("BUT", 7, INPUT_PULLUP); //setup tag with name "BUT" for reading value from 7 pin 
+  Tag tag("ANALOG", 5, INPUT, ANALOG_PIN); //setup tag with name "ANALOG" for reading value from 5 pin 
+  tag.setScale(0,1023,0,5);//setup scale
+  tag.setDeadband(0.1);//setup deadband
   cloudclient.addTag(tag); // bind tag to the cloud. In the loop every timer period (default 1000ms) pin be readed and send to the cloud if the value is changed
   
-   Tag tag2("L3", 3, OUTPUT, ANALOG_PIN); //setup tag with name "L3" for writing value to 3 pin
-  cloudclient.addTag(tag2); // bind tag the cloud
 }
 
 void loop(){    
