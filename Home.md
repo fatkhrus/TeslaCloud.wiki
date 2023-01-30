@@ -86,7 +86,7 @@ void setup(){
   Serial.begin(9600);
  
   //cloudclient.connect(); //connect by getting IP address for DHCP. This command takes more sketch memory than connecting by using static IP address
-  cloudclient.connect(ip, mac); //connect by using static IP address
+  cloudclient.connect(ip); //connect by using static IP address
   
   Tag tag("BUT", 7, INPUT_PULLUP); //setup tag with name "BUT" for reading value from 7 pin 
   cloudclient.addTag(tag); // bind tag to the cloud. In the loop every timer period (default 1000ms) pin be readed and send to the cloud if the value is changed
