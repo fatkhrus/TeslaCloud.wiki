@@ -1,4 +1,0 @@
-* Home
-* Tag
-* TagCloud
-* WebSettings
