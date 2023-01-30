@@ -42,6 +42,8 @@ void loop() {
 ```
 <a id="results"></a>
 ## Results
-When you first start this example Wi-Fi is initialized like AP. You have to find "ESP WEB Config" like in the picture:
+When you first start this example Wi-Fi is initialized like AP. You have to find "ESP WEB Config" point like in the picture:
 ![image](https://user-images.githubusercontent.com/29060915/215436616-09124447-7b30-4da7-9601-8f18f7b496df.png)
+After connecting to this point you have to choose "192.168.1.1" IP address and you'll see this picture: 
+![image](https://user-images.githubusercontent.com/29060915/215437597-70c27144-4d3a-4879-a5d3-addcd44e6d18.png)
 
