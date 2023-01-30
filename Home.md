@@ -50,7 +50,7 @@ WiFiConfig getWiFiConfig(); // get WI-FI configuration for the device
 //      char pass[25];
 //    };
 void setDebugFileMessage(String msg)//set debug message into the debug file (ONLY FOR ESP)
-void setFS(fs::FS *useFS) //set file system LittleFS or SPIFFS (ONLY FOR ESP)
+void setFS(fs::FS *useFS) //set file system LittleFS or SNIFFS (ONLY FOR ESP)
 fs::FS * getFS();//get file system
 void setTimeServerConfig(TimeServerConfig config);//set time server config (ONLY FOR ESP)
 //struct TimeServerConfig{
