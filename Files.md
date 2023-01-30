@@ -33,3 +33,5 @@ After uploading this code on your device you can see Files tab:
 # Files possibilities
 
 * On the root folder you can upload Screens ([exported in json format from TeslaSCADA IDE](https://teslascada.com/HTML/screens.html). You can use them if you don't want to have TeslaSCADA2 Runtime permanently running. Screens will be uploaded from this ESP device if you enable Screen file menu and setup Main screen (optional).
+* In the /debug/ folder you can store debug information of the device. To do this you have to Enable Debug File possibility and setup Storage period.
+* If you enable History possibilities in the Tag settings this information will be stored in the folder /history/NAME_OF_THE_TAG/DATETIME. This information you can get by clicking history icon on the Tag card of the WEB interface (if TeslaSCADA2 Runtime is not running at this moment).
