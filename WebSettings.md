@@ -32,8 +32,8 @@ WebSettings websettings; //setup WEB settings
 
 void setup() {
   websettings.setTeslaCloud(&cloudclient); //bind cloud client and WEB settings
-  cloudclient.connect();  //connect cloud client
-  websettings.init();  //initializi web settings
+  cloudclient.connect();  //connection of the cloud client
+  websettings.init();  //initialize web settings
 }
 void loop() {
   websettings.tick();  //making request to web interface every cycle
