@@ -10,3 +10,7 @@ Where:
 > TeslaCloud Settings
 * Username - username of your Tesla Cloud account.
 * Password - password of your Tesla Cloud account.
+
+> Time server (Timer server is needed for time synchronization)
+* GMT zone - GMT zone for time server
+* Server - NTP server for getting time information
