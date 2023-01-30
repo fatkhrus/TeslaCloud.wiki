@@ -15,7 +15,7 @@ struct TagCloud{
   String description=""; //description of the represented value
   View viewtype=VIEW_VALUE; //type of the card. Possible values: VIEW_VALUE, VIEW_CIRPROGRESS, VIEW_PROGRESS, 
 //VIEW_ICON, VIEW_BUTTON, VIEW_INPUT, VIEW_SLIDE, VIEW_KNOB
-  String icon=""; //icon of the card
+  String icon=""; //icon of the card. Name of the iconst you can find [here](https://fonts.google.com/icons?icon.set=Material+Icons)
   float minvalue=0; //minimum value
   float maxvalue=0; //maximum value
 
