@@ -40,31 +40,38 @@ struct ColorRange{
 #define MAGENTA 0xFF00FF
 ```
  
-<a id="examplearduino"></a>
-## Example for Arduino
+<a id="example"></a>
+## Example
 ```cpp
-// example read pins from the Arduino UNO and send it to the Tesla Cloud
-// get other tag's value and write it to Arduino other pin.
-
 #include "TeslaCloud.h"
 
-IPAddress ip(192,168,1,55); //setup static IP address
-TeslaCloud cloudclient("username","password",1); //create cloud client with username, password and deviceid
+const char* ssid="ssid"; //your router's ssid
+const char* password = "pass"; //your router's password
+TeslaCloud cloudclient("username","password",1); //create cloud client with username, password of Tesla Cloud account and deviceid
 
 void setup(){
-  Serial.begin(9600);
+  Serial.begin(115200);
  
-  //cloudclient.connect(); //connect by getting IP address for DHCP. This command takes more sketch memory than connecting by using static IP address
-  cloudclient.connect(ip); //connect by using static IP address
+
+  cloudclient.connect(ssid, password); //connect to Wi-Fi by using ssid and password
+  Tag tag("ANALOG", 0, INPUT, ANALOG_PIN); //setup tag with name "ANALOG" for reading value from 0 pin 
+  tag.setScale(0,1023,0,5);//setup scale
+  tag.setDeadband(0.1);//setup deadband
+  TagCloud tagcloud; //init tagcloud
+  tagcloud.unit = "V"; //setup unit value
+  tagcloud.description="Voltage";//description
+  tagcloud.viewtype = VIEW_PROGRESS;//choose progress bar view type
+  tagcloud.icon = "speed"; //choose icon 'speed'
+  tagcloud.minvalue = 0; //minimum value for progress bar
+  tagcloud.maxvalue = 5; //maximum value for progress bar
+  tagcloud.color1 = ColorRange(0, 5, WHITE); //color for foreground
+  tagcloud.bgcolor1 = ColorRange(0,2.5, GREEN);//colors for background
+  tagcloud.bgcolor2 = ColorRange(2.5, 5, RED);
+  cloudclient.addTag(tag, tagcloud); // bind tag to the cloud. In the loop every timer period (default 1000ms) pin be readed and send to the cloud if the value is changed
   
-  Tag tag("BUT", 7, INPUT_PULLUP); //setup tag with name "BUT" for reading value from 7 pin 
-  cloudclient.addTag(tag); // bind tag to the cloud. In the loop every timer period (default 1000ms) pin be readed and send to the cloud if the value is changed
-  
-   Tag tag2("L3", 3, OUTPUT, DIGITAL_PIN); //setup tag with name "L3" for writing value to 3 pin
-  cloudclient.addTag(tag2); // bind tag the cloud
 }
 
 void loop(){    
-  if (cloudclient.run()); //every cycle request pins and if the value is changed send to the Tesla Cloud. Also if new value comes from the Cloud it will be written into the output tag.
+  if (cloudclient.run());//every cycle request pins and if the value is changed send to the Tesla Cloud. Also if new value comes from the Cloud it will be written into the output tag.
 }
 ```
