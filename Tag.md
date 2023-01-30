@@ -42,8 +42,7 @@ void setup(){
  
   
   cloudclient.connect(ssid, password); //connect to Wi-Fi by using ssid and password
-  
-  Tag tag("ANALOG", 5, INPUT, ANALOG_PIN); //setup tag with name "ANALOG" for reading value from 5 pin 
+  Tag tag("ANALOG", 0, INPUT, ANALOG_PIN); //setup tag with name "ANALOG" for reading value from 0 pin 
   tag.setScale(0,1023,0,5);//setup scale
   tag.setDeadband(0.1);//setup deadband
   cloudclient.addTag(tag); // bind tag to the cloud. In the loop every timer period (default 1000ms) pin be readed and send to the cloud if the value is changed
