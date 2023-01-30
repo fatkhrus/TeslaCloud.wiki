@@ -5,4 +5,5 @@
   * [Connections](https://github.com/fatkhrus/TeslaCloud/wiki/Connections)
   * [Tags](https://github.com/fatkhrus/TeslaCloud/wiki/Tags)
   * [Debug](https://github.com/fatkhrus/TeslaCloud/wiki/Debug)
+  * [Files](https://github.com/fatkhrus/TeslaCloud/wiki/Files)
 
