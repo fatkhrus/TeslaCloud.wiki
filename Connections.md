@@ -14,3 +14,5 @@ Where:
 > Time server (Timer server is needed for time synchronization)
 * GMT zone - GMT zone for time server
 * Server - NTP server for getting time information
+
+After Save your Connections information (Wi-Fi Settings) you can find the Web settings page at the address that your router is provided.
